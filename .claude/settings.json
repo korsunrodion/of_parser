@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv/Scripts/python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(venv/Scripts/python -c \"import peewee; print\\(peewee.__version__\\)\")",
+      "Bash(venv/Scripts/pip.exe install *)",
+      "Bash(\"e:/work/smth/job-parser/venv/Scripts/pip\" freeze *)",
+      "Bash(rm -rf \"e:/work/OF/of_parser/venv\")",
+      "Bash(python -m venv \"e:/work/OF/of_parser/venv\")",
+      "Bash(\"e:/work/OF/of_parser/venv/Scripts/pip\" install *)",
+      "Bash(\"e:/work/OF/of_parser/venv/Scripts/python\" -c \"import peewee; import bs4; import playwright; print\\('All imports OK'\\)\")",
+      "Bash(venv/Scripts/python pandas/test_classifier.py)",
+      "Bash(venv/Scripts/python pandas/diagnose_data.py)",
+      "Bash(venv/Scripts/python pandas/test_classifier_tree_v3.py)",
+      "Bash(venv/Scripts/python -c \"import xgboost\")"
+    ]
+  }
+}

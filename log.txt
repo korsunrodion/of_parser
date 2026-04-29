@@ -1,0 +1,16 @@
+         id    user_id     user_name        subscribed_at timeline  ... risk_level                  model_id         tracking_model_id tracking_model_name                 updated_at
+0      2045  556756024    u556756024            Not Found           ...    No risk  69d3e94b9e4b97439717e5a7  69d7fbde8daa08aad4019a71          @Zennaxbby 2026-04-20 19:49:40.920447
+1       533  449646644    u449646644  2026-03-17 19:32:00           ...    No risk  69d3e9c99e4b97439717e5ac  69d7c2e2d58a40a7dd2b73ed           @ggnoemie 2026-04-20 19:33:05.963571
+2       534   38110314     u38110314  2026-03-17 13:37:00           ...    No risk  69d3e9c99e4b97439717e5ac  69d7c2e2d58a40a7dd2b73ed           @ggnoemie 2026-04-20 19:33:06.075421
+3       535  544498102    u544498102  2026-03-17 11:47:00           ...    No risk  69d3e9c99e4b97439717e5ac  69d7c2e2d58a40a7dd2b73ed           @ggnoemie 2026-04-20 19:33:06.182262
+4       536   23922663  retartarsauc  2026-03-17 09:56:00           ...    No risk  69d3e9c99e4b97439717e5ac  69d7c2e2d58a40a7dd2b73ed           @ggnoemie 2026-04-20 19:33:06.290065
+...     ...        ...           ...                  ...      ...  ...        ...                       ...                       ...                 ...                        ...
+2768  28274   34813826  johnmcgregor  2025-08-29 03:38:00           ...    No risk  69d3e9d99e4b97439717e5ae  69d7b05543bff580249f2dac               gosha 2026-04-20 23:56:40.593920
+2769  28275   94570182  muereseisela  2025-08-29 03:28:00           ...    No risk  69d3e9d99e4b97439717e5ae  69d7b05543bff580249f2dac               gosha 2026-04-20 23:56:40.702480
+2770  28276  422703565       atdawn7  2025-08-29 03:15:00           ...    No risk  69d3e9d99e4b97439717e5ae  69d7b05543bff580249f2dac               gosha 2026-04-20 23:56:40.811167
+2771  28278  115025395    u115025395  2025-08-29 03:12:00           ...    No risk  69d3e9d99e4b97439717e5ae  69d7b05543bff580249f2dac               gosha 2026-04-20 23:56:41.138588
+2772  28280  480559170       hirte98  2025-08-29 03:09:00           ...    No risk  69d3e9d99e4b97439717e5ae  69d7b05543bff580249f2dac               gosha 2026-04-20 23:56:41.357928
+
+[2773 rows x 13 columns]
+
+============================================================

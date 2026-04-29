@@ -1,0 +1,291 @@
+{
+  "features": [
+    "log_min_id_diff_1h",
+    "log_min_id_diff_4h",
+    "log_min_id_diff_24h",
+    "log_min_id_diff_168h",
+    "log_min_id_diff_336h",
+    "log_min_id_diff_672h",
+    "close_id_count_1h",
+    "close_id_count_4h",
+    "close_id_count_24h",
+    "close_id_count_168h",
+    "close_id_count_336h",
+    "close_id_count_672h",
+    "partner_count_1h",
+    "partner_count_4h",
+    "partner_count_24h",
+    "partner_count_168h",
+    "partner_count_336h",
+    "partner_count_672h",
+    "log_min_time_diff",
+    "log_model_norisk_median_id_diff",
+    "rel_min_id_diff_24h",
+    "user_model_count",
+    "user_max_risk_elsewhere"
+  ],
+  "thresholds": {
+    "Very High": {
+      "feature": "log_min_id_diff_24h",
+      "threshold": 7.601151704788208,
+      "left": {
+        "feature": "close_id_count_4h",
+        "threshold": 1.5,
+        "left": {
+          "feature": "user_max_risk_elsewhere",
+          "threshold": 2.5,
+          "left": {
+            "feature": "log_min_id_diff_168h",
+            "threshold": 7.504728555679321,
+            "left": {
+              "label": 0
+            },
+            "right": {
+              "feature": "partner_count_4h",
+              "threshold": 21.0,
+              "left": {
+                "label": 0
+              },
+              "right": {
+                "label": 1
+              }
+            }
+          },
+          "right": {
+            "feature": "partner_count_4h",
+            "threshold": 5.5,
+            "left": {
+              "label": 1
+            },
+            "right": {
+              "label": 0
+            }
+          }
+        },
+        "right": {
+          "feature": "log_min_id_diff_4h",
+          "threshold": 7.391709804534912,
+          "left": {
+            "feature": "log_min_id_diff_1h",
+            "threshold": 6.82382869720459,
+            "left": {
+              "feature": "rel_min_id_diff_24h",
+              "threshold": 10.984848499298096,
+              "left": {
+                "feature": "log_min_time_diff",
+                "threshold": 0.8958797454833984,
+                "left": {
+                  "label": 0
+                },
+                "right": {
+                  "feature": "log_min_id_diff_168h",
+                  "threshold": 1.5222612023353577,
+                  "left": {
+                    "label": 0
+                  },
+                  "right": {
+                    "feature": "rel_min_id_diff_24h",
+                    "threshold": 1.2372960448265076,
+                    "left": {
+                      "label": 1
+                    },
+                    "right": {
+                      "label": 1
+                    }
+                  }
+                }
+              },
+              "right": {
+                "label": 0
+              }
+            },
+            "right": {
+              "feature": "user_max_risk_elsewhere",
+              "threshold": 3.5,
+              "left": {
+                "feature": "user_model_count",
+                "threshold": 1.5,
+                "left": {
+                  "feature": "partner_count_336h",
+                  "threshold": 114.5,
+                  "left": {
+                    "feature": "rel_min_id_diff_24h",
+                    "threshold": 1.686819612979889,
+                    "left": {
+                      "label": 1
+                    },
+                    "right": {
+                      "label": 0
+                    }
+                  },
+                  "right": {
+                    "label": 0
+                  }
+                },
+                "right": {
+                  "label": 0
+                }
+              },
+              "right": {
+                "feature": "log_min_id_diff_4h",
+                "threshold": 5.833132028579712,
+                "left": {
+                  "label": 0
+                },
+                "right": {
+                  "feature": "partner_count_24h",
+                  "threshold": 15.0,
+                  "left": {
+                    "feature": "partner_count_1h",
+                    "threshold": 4.5,
+                    "left": {
+                      "label": 1
+                    },
+                    "right": {
+                      "label": 0
+                    }
+                  },
+                  "right": {
+                    "label": 1
+                  }
+                }
+              }
+            }
+          },
+          "right": {
+            "feature": "log_min_id_diff_672h",
+            "threshold": 6.62934947013855,
+            "left": {
+              "label": 0
+            },
+            "right": {
+              "feature": "close_id_count_672h",
+              "threshold": 29.5,
+              "left": {
+                "feature": "log_min_id_diff_4h",
+                "threshold": 7.475561618804932,
+                "left": {
+                  "label": 0
+                },
+                "right": {
+                  "feature": "partner_count_24h",
+                  "threshold": 9.0,
+                  "left": {
+                    "label": 0
+                  },
+                  "right": {
+                    "feature": "partner_count_168h",
+                    "threshold": 33.0,
+                    "left": {
+                      "label": 0
+                    },
+                    "right": {
+                      "label": 1
+                    }
+                  }
+                }
+              },
+              "right": {
+                "feature": "log_min_id_diff_672h",
+                "threshold": 7.475244522094727,
+                "left": {
+                  "label": 0
+                },
+                "right": {
+                  "label": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "feature": "close_id_count_1h",
+        "threshold": 1.5,
+        "left": {
+          "feature": "log_min_id_diff_1h",
+          "threshold": 8.129827976226807,
+          "left": {
+            "feature": "log_min_id_diff_4h",
+            "threshold": 8.04479694366455,
+            "left": {
+              "label": 0
+            },
+            "right": {
+              "label": 1
+            }
+          },
+          "right": {
+            "feature": "rel_min_id_diff_24h",
+            "threshold": 0.04658029228448868,
+            "left": {
+              "feature": "close_id_count_4h",
+              "threshold": 1.5,
+              "left": {
+                "label": 0
+              },
+              "right": {
+                "label": 1
+              }
+            },
+            "right": {
+              "label": 0
+            }
+          }
+        },
+        "right": {
+          "feature": "close_id_count_336h",
+          "threshold": 31.0,
+          "left": {
+            "feature": "partner_count_1h",
+            "threshold": 5.5,
+            "left": {
+              "feature": "log_min_id_diff_1h",
+              "threshold": 11.267422676086426,
+              "left": {
+                "feature": "log_min_id_diff_336h",
+                "threshold": 6.463104963302612,
+                "left": {
+                  "label": 0
+                },
+                "right": {
+                  "feature": "log_min_id_diff_4h",
+                  "threshold": 7.737247467041016,
+                  "left": {
+                    "label": 0
+                  },
+                  "right": {
+                    "feature": "log_min_time_diff",
+                    "threshold": 2.2499048709869385,
+                    "left": {
+                      "label": 1
+                    },
+                    "right": {
+                      "label": 1
+                    }
+                  }
+                }
+              },
+              "right": {
+                "label": 0
+              }
+            },
+            "right": {
+              "feature": "log_min_id_diff_672h",
+              "threshold": 9.076890468597412,
+              "left": {
+                "label": 0
+              },
+              "right": {
+                "label": 1
+              }
+            }
+          },
+          "right": {
+            "label": 0
+          }
+        }
+      }
+    }
+  }
+}
